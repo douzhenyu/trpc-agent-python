@@ -60,6 +60,7 @@ nav:
       - Runtime:
           - Filter: en/filter.md
           - Human in the Loop: en/human_in_the_loop.md
+          - Plan Mode: en/plan.md
           - Cancellation: en/cancel.md
   - 中文:
       - 概览: zh/index.md
@@ -102,4 +103,5 @@ nav:
       - 运行时:
           - Filter: zh/filter.md
           - Human in the Loop: zh/human_in_the_loop.md
+          - Plan Mode: zh/plan.md
           - Cancellation: zh/cancel.md
